@@ -10,7 +10,7 @@ Differentiation stabilises molecular information specifying a developmental iden
 In the ideal logical-reset model, the minimum power per occupied record depends on the uncertainty among developmental labels and the rate of resetting.
 
 $$
-\frac{P_{\min}}{M}=\frac{k_{\mathrm B}T\ln 2}{t_c}\left[\log_2 K-I_{\mathrm{spec}}\right]\ln\!\left(\frac{1}{s}\right)
+\frac{P_{\min}}{M}=\frac{k_{\mathrm B}T\ln 2}{t_c}\left[\log_2 K-I_{\mathrm{spec}}\right]\ln\left(\frac{1}{s}\right)
 $$
 
 Here *s* is the probability that a record persists throughout the commitment interval *t*<sub>c</sub>. The uncertainty discarded on resetting a common register is log₂ *K* − *I*<sub>spec</sub> bits.
