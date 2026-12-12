@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+cache/
+workbooks/
+*.log
+reports/
+results/
+figures/
+tables/
+main/
+mappings/
+handover_complete/figure_data/
+handover_complete/figures/
+research/final_inputs/*.gz
+# Locally restored third-party tables and reversible plot layers
+/source_data/inputs/birket_table1.tsv
+/source_data/recovered/incorporation.tsv.gz
+/source_data/recovered/quality_counts.tsv.gz
+*.xlsx
+*.xls
+*.part

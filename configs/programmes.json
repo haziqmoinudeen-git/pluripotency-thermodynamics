@@ -1,0 +1,16 @@
+{
+  "human": {
+    "Pluripotency": ["POU5F1", "NANOG", "SOX2", "KLF4", "LIN28A", "PRDM14", "UTF1", "ZFP42"],
+    "Endoderm": ["SOX17", "GATA4", "FOXA2", "CXCR4", "CER1", "HHEX", "GSC"],
+    "Mesoderm": ["T", "MIXL1", "EOMES", "GATA2", "MESP1", "TBX6", "HAND1"],
+    "Ectoderm": ["SOX1", "PAX6", "NES", "NCAM1", "SOX3", "HES5"],
+    "Trophectoderm": ["CDX2", "GATA3", "KRT18", "ELF5", "TFAP2C"]
+  },
+  "mouse": {
+    "Pluripotency": ["Pou5f1", "Nanog", "Sox2", "Klf4", "Lin28a", "Prdm14", "Utf1", "Zfp42"],
+    "Endoderm": ["Sox17", "Gata4", "Foxa2", "Cxcr4", "Cer1", "Hhex", "Gsc"],
+    "Mesoderm": ["T", "Mixl1", "Eomes", "Gata2", "Mesp1", "Tbx6", "Hand1"],
+    "Ectoderm": ["Sox1", "Pax6", "Nes", "Ncam1", "Sox3", "Hes5"],
+    "Trophectoderm": ["Cdx2", "Gata3", "Krt18", "Elf5", "Tfap2c"]
+  }
+}

@@ -1,0 +1,1 @@
+Run make verify for the numerical tests in production/check.py. The smoke target is the final step of make reproduce-publication. It checks the exported file counts by extension and all twelve supplementary table groups.

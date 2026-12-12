@@ -1,0 +1,35 @@
+state	stage	n
+hPSC	transcript rows	30529
+hPSC	named distinct source symbols	14720
+hPSC	symbols grouped including missing label	14721
+hPSC	baseline threshold	14139
+hPSC	negative slope after baseline filter	11918
+hPSC	R2 threshold after sign	10595
+hPSC	half-life bounds after R2	10593
+hPSC	RefGene lengths after fitting	9735
+mesoderm	transcript rows	33614
+mesoderm	named distinct source symbols	14609
+mesoderm	symbols grouped including missing label	14610
+mesoderm	baseline threshold	13556
+mesoderm	negative slope after baseline filter	7154
+mesoderm	R2 threshold after sign	5699
+mesoderm	half-life bounds after R2	5698
+mesoderm	RefGene lengths after fitting	5203
+endoderm	transcript rows	28410
+endoderm	named distinct source symbols	13267
+endoderm	symbols grouped including missing label	13268
+endoderm	baseline threshold	12711
+endoderm	negative slope after baseline filter	8761
+endoderm	R2 threshold after sign	7140
+endoderm	half-life bounds after R2	7136
+endoderm	RefGene lengths after fitting	6613
+ectoderm	transcript rows	51347
+ectoderm	named distinct source symbols	17311
+ectoderm	symbols grouped including missing label	17312
+ectoderm	baseline threshold	16145
+ectoderm	negative slope after baseline filter	13640
+ectoderm	R2 threshold after sign	12345
+ectoderm	half-life bounds after R2	12344
+ectoderm	RefGene lengths after fitting	10713
+four-state union	non-missing fitted symbols	15203
+four-state union	fit rows	35771

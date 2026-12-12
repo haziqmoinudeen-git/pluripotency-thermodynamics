@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The thermodynamic cost of maintaining pluripotency</title><style>*{box-sizing:border-box}body{margin:0;background:#fafaf7;color:#203344;font:17px/1.65 "DejaVu Sans",sans-serif;border-top:6px solid #23816d}main{max-width:960px;margin:6% auto;padding:0 5%;box-sizing:content-box}h1,h2,.math{font-family:Georgia,"DejaVu Serif",serif;font-weight:400;line-height:1.13;letter-spacing:-.035em}h1{font-size:clamp(34px,5vw,65px);margin:.42em 0}h2{margin:1.55em 0 .5em;font-size:clamp(25px,3vw,38px);border-top:1px solid #c9d6d4;padding-top:.7em}.eyebrow{color:#216b60;font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:bold}p{max-width:80ch;overflow-wrap:anywhere}h1+p{font-size:15px}p:has(img){max-width:none;margin:32px 0}p:has(img)+p{font:normal 25px/1.5 Georgia,"DejaVu Serif",serif;max-width:64ch}img{width:100%;display:block}a[href]{color:#14695c;text-underline-offset:4px}pre{background:#edf2ef;padding:18px 24px;overflow:auto;font-size:15px}code{font-size:.94em}.math{font-size:clamp(18px,2.6vw,32px);padding:30px 0;text-align:center;color:#614792;line-height:1.7}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}.gallery a:first-child{grid-column:1/-1;width:76%;margin:auto}.gallery a{padding:10px;background:white}@media(max-width:650px){.gallery{display:block}.gallery a,.gallery a:first-child{display:block;width:100%;margin:14px 0}body{font-size:15px}p:has(img)+p{font-size:20px}pre{padding:12px}}
+</style><main><div class="eyebrow">Theoretical biology &nbsp; / &nbsp; Computational companion</div><h1>The thermodynamic cost of maintaining pluripotency</h1>
+<p><strong>Haziq Moinudeen</strong> · <a href="mailto:haziq.moinudeen.25@ucl.ac.uk">haziq.moinudeen.25@ucl.ac.uk</a><br />
+UCL Elizabeth Garrett Anderson Institute for Women’s Health, 84–86 Chenies Mews, London WC1E 6HU, United Kingdom.</p>
+<p><img alt="Transient records are written, reset and rewritten. A retained label persists across the same time window." src="media/banner.svg" /></p>
+<p>Why might a cell spend energy to keep several developmental futures open? This study relates the lifetime of molecular records to the power required to maintain developmental plasticity.</p>
+<p><a title="Repository path · LICENSE">MIT software</a> · <a title="Repository path · DATA_LICENSE">CC BY 4.0 data, figures and documentation</a> · <a title="Repository path · THIRD_PARTY_NOTICES.md">Third-party terms</a></p>
+<p>Paper pending · Supplement pending · Zenodo pending</p>
+<h2>Check the published calculations</h2>
+<p>From a clean checkout on Linux with Python 3.12.7 and GNU Make, use the included derived data.</p>
+<pre><code class="language-bash">make environment
+source .venv/bin/activate
+make verify
+</code></pre>
+<p>This offline check validates 95 source views and writes the principal ratios to <code>results/principal.tsv</code>. Original protein cohort summaries are included. Individual protein coordinates and the complete respiration table require local restoration. See <a title="Repository path · data/README.md">input instructions</a> before running <code>make reproduce-publication</code> for all 11 plates, 76 panels and 12 supplementary table groups.</p>
+<h2>What does it cost to reset a record?</h2>
+<p>Two cells can store the same amount of developmental information while replacing their molecular records at very different rates. In the model, a write event establishes a label. A reset removes it. A label that survives the commitment window can contribute to a persistent configuration.</p>
+<div class="math">P<sub>min</sub> / M = (k<sub>B</sub> T ln 2 / t<sub>c</sub>) [log₂ K − I<sub>spec</sub>] ln(1/s)</div>
+
+<p>Here <strong>M</strong> counts occupied records and <strong>s</strong> is survival over the commitment time <strong>t</strong><sub>c</sub>. The ideal reset maps <strong>K</strong> possible labels to a common state. The discarded uncertainty is log₂ K − I<sub>spec</sub> bits under the model’s prior, with retained side information accounted for separately. Shorter persistence requires faster renewal. The biochemical model prices each replacement at ε, giving P<sub>bio</sub> / M = (ε / t<sub>c</sub>) ln(1/s). Neither expression measures whole-cell ATP consumption.</p>
+<h2>From single cells to energy demand</h2>
+<p>The single-cell map follows 758 profiles during endoderm induction. Sampling time is encoded by colour and shape. The coordinates describe expression similarity. They do not track individual cells through time.</p>
+<div class="gallery"><a href="media/2A.png"><img src="media/2A.png" alt="UMAP of 758 single cells during endoderm induction, grouped by sampling time"></a><a href="media/1C.png"><img src="media/1C.png" alt="Survival probability over one, four and eight hours as the reset rate increases"></a><a href="media/4E.png"><img src="media/4E.png" alt="Inhibitor-sensitive oxygen consumption in embryonic stem cells and neural stem cells"></a><a href="media/2D.png"><img src="media/2D.png" alt="Apparent RNA half-life distributions for four human cell states"></a><a href="media/3C.png"><img src="media/3C.png" alt="Apparent RNA half-lives in wild-type and Smg5 or Smg6 knockout cells"></a></div>
+
+<p>The survival curves show the theoretical time windows. The respiration panel compares inhibitor-sensitive oxygen consumption. The RNA panels show individual apparent half-lives across human cell states and in a mouse surveillance perturbation. Protein labelling provides a separate comparison of replacement scenarios, including growth dilution. The reconstructed ATP supply comparison uses published fluxes and oxidative fractions.</p>
+<p><a title="Repository path · source_data/">Figure sources</a> · <a title="Repository path · data/columns.tsv">Column definitions</a> · <a title="Repository path · documentation/METHODS.md">Methods</a> · <a title="Repository path · documentation/AI_ASSISTANCE.md">AI assistance</a></p>
+<h2>Rebuild from study inputs</h2>
+<p>Use a separate checkout. Restore the local-only tables first. Follow <a title="Repository path · data/README.md">acquisition instructions</a> and the <a title="Repository path · data/dataset_manifest.tsv">dataset manifest</a> for GSE75748, GSE269272, GSE153455, GSE13609, GSE252199 and the published workbooks. Supply manual inputs first. After activating the environment, run</p>
+<pre><code class="language-bash">python3 production/acquire.py --fetch
+make data
+make all
+</code></pre>
+<p>Only designated downloads are fetched. Checksums protect against changed snapshots. In the original production run the processed-input stages were tested with local files and extracted tables. Live acquisition and workbook extraction remain untested. The independent cell-type snapshot and some supplementary results rely on archived outputs. The exact historical OmniPath graph may be unavailable. See <a title="Repository path · documentation/REPRODUCIBILITY.md">reproduction limits</a>.</p>
+<h2>Repository guide</h2>
+<pre><code class="language-text">data/               Resource manifest and column definitions
+source_data/        Derived tables used by the quick workflow
+scripts/            Research analyses and embedding functions
+handover_complete/  Recovery of supporting arrays and null draws
+production/         Figure and table code, acquisition and tests
+documentation/      Methods, validation and provenance
+docs/               Static companion page and approved panel previews
+</code></pre>
+<p><a title="Repository path · environment.yml">Environment</a> · <a title="Repository path · requirements.lock">Locked dependencies</a> · <a title="Repository path · documentation/WORKFLOW.md">Workflow</a> · <a title="Repository path · DATA_LICENSES.tsv">Data rights</a> · <a title="Repository path · CHANGELOG.md">Release notes</a></p>
+<h2>Citation</h2>
+<p>Haziq Moinudeen. <em>The thermodynamic cost of maintaining pluripotency</em>. Computational companion, v1.0.0. Cite the <a title="Repository path · data/dataset_manifest.tsv">original studies</a> alongside the <a title="Repository path · CITATION.cff">software</a>.</p>
+<pre><code class="language-bibtex">@misc{moinudeen_pluripotency,
+  author = {Moinudeen, Haziq},
+  title = {The thermodynamic cost of maintaining pluripotency},
+  howpublished = {Computational companion},
+  version = {v1.0.0}
+}
+</code></pre></main></html>

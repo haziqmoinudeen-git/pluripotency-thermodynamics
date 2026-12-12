@@ -1,0 +1,30 @@
+source	result	value	unit	interpretation
+Huth et al. 2022	2i WT mean half-life	141.0	min	SLAM-seq, Fig. 3E
+Huth et al. 2022	2i Smg5 KO mean half-life	167.0	min	SLAM-seq, Fig. 3E
+Huth et al. 2022	2i Smg6 KO mean half-life	188.0	min	SLAM-seq, Fig. 3E
+Huth et al. 2022	N0–N6 WT mean half-life	149.0	min	SLAM-seq, Fig. 3E
+Huth et al. 2022	N0–N6 Smg5 KO mean half-life	160.0	min	SLAM-seq, Fig. 3E
+Huth et al. 2022	N0–N6 Smg6 KO mean half-life	182.0	min	SLAM-seq, Fig. 3E
+Birket et al. 2011	H9 hESC generation time	20.3	h	Fig. 6
+Birket et al. 2011	H9 NSC generation time	14.2	h	Fig. 6
+Birket et al. 2011	I6 hESC generation time	24.2	h	Fig. 6
+Birket et al. 2011	I6 NSC generation time	14.1	h	Fig. 6
+Birket et al. 2011	hESC macromolecule-synthesis-sensitive respiration	41.0	percent	Translation and DNA/RNA synthesis inhibition, Discussion
+Birket et al. 2011	NSC macromolecule-synthesis-sensitive respiration	52.0	percent	Translation and DNA/RNA synthesis inhibition, Discussion
+Protein D2O study 2025	hiPSC protein apparent rate 10th percentile	0.033	h^-1	Isotope incorporation includes growth dilution, Fig. 4B
+Protein D2O study 2025	early mesendoderm proteins fitted	1892.0	proteins	Nonstationary D2O incorporation, Table S6 and Fig. 6
+Birket et al. 2011	hESC translation-sensitive oxygen flux	32.7	pmol O2/min/10 ug protein	Table 1, SEM 5.3
+Birket et al. 2011	NSC translation-sensitive oxygen flux	19.2	pmol O2/min/10 ug protein	Table 1, SEM 1.5
+Birket et al. 2011	hESC DNA/RNA synthesis-sensitive oxygen flux	18.8	pmol O2/min/10 ug protein	Table 1, SEM 0.7
+Birket et al. 2011	NSC DNA/RNA synthesis-sensitive oxygen flux	13.5	pmol O2/min/10 ug protein	Table 1, SEM 1.4
+Birket et al. 2011	hESC proteasome-sensitive oxygen flux	9.9	pmol O2/min/10 ug protein	Table 1, SEM 2.7
+Birket et al. 2011	NSC proteasome-sensitive oxygen flux	8.3	pmol O2/min/10 ug protein	Table 1, SEM 1.4
+Birket derived	oxphos ratio hESC/NSC	2.055555555555556	ratio	common protein basis
+Birket derived	oxphos difference hESC − NSC	262.20000000000005	pmol ATP/min/10 µg protein	common protein basis
+Birket derived	oxphos differentiation change	-51.35135135135136	percent	relative to hESC
+Birket derived	glycolysis ratio hESC/NSC	0.7504409171587835	ratio	common protein basis
+Birket derived	glycolysis difference hESC − NSC	-50.7194805	pmol ATP/min/10 µg protein	common protein basis
+Birket derived	glycolysis differentiation change	33.254994115467866	percent	relative to hESC
+Birket derived	total ratio hESC/NSC	1.468253968334803	ratio	common protein basis
+Birket derived	total difference hESC − NSC	211.4805195	pmol ATP/min/10 µg protein	common protein basis
+Birket derived	total differentiation change	-31.89189189564159	percent	relative to hESC

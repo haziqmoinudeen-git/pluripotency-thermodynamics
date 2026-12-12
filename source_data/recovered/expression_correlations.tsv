@@ -1,0 +1,127 @@
+unit_of_analysis	n	predictor	quantity	rho	p
+single cells	758	time_h	S_R	-0.21518913519613825	2.1636283610181043e-09
+single cells	758	time_h	I_lineage	-0.7062331729075025	1.6926304811192909e-115
+single cells	758	time_h	H_lineage	0.7062331729075025	1.6926304811192909e-115
+single cells	758	time_h	effective_K	0.7062331729075025	1.6926304811192909e-115
+single cells	758	time_h	score_Pluripotency	-0.824831904298826	2.0612832477275774e-189
+single cells	758	time_h	score_Endoderm	0.6775706235755025	5.604485188675709e-103
+single cells	758	time_h	score_Mesoderm	0.3284856630438509	1.5747134469367028e-20
+single cells	758	time_h	score_Ectoderm	0.3728964199380807	2.0360820009691783e-26
+single cells	758	time_h	score_Trophectoderm	-0.24117465070466215	1.713256032333899e-11
+single cells	758	time_h	p_Pluripotency	-0.6873726632424602	4.272231252035908e-107
+single cells	758	time_h	p_Endoderm	0.7380049346835622	2.8059160858034236e-131
+single cells	758	time_h	p_Mesoderm	0.5070521052805467	9.270694686924566e-51
+single cells	758	time_h	p_Ectoderm	0.7163542507260153	2.739801118836889e-120
+single cells	758	time_h	p_Trophectoderm	0.44503051030082713	3.7939448334030105e-38
+single cells	758	time_h	S_R_z	-0.2063751057209197	9.789186525245e-09
+single cells	758	time_h	DKL_from_0h	0.6706765618528059	3.5481520210661876e-100
+single cells	758	n_genes	S_R	0.5461326637646522	3.7871122625709727e-60
+single cells	758	n_genes	I_lineage	-0.06825178861652025	0.06035600293205575
+single cells	758	n_genes	H_lineage	0.06825178861652025	0.06035600293205575
+single cells	758	n_genes	effective_K	0.06825178861652025	0.06035600293205575
+single cells	758	n_genes	score_Pluripotency	0.01808661956088937	0.619064899439689
+single cells	758	n_genes	score_Endoderm	0.16789702947420598	3.35313017154853e-06
+single cells	758	n_genes	score_Mesoderm	0.09550897924080157	0.008508102939165674
+single cells	758	n_genes	score_Ectoderm	0.20884768068985457	6.4523661349061555e-09
+single cells	758	n_genes	score_Trophectoderm	0.20248650670322452	1.86611699616414e-08
+single cells	758	n_genes	p_Pluripotency	-0.12589186288973556	0.0005124928306627232
+single cells	758	n_genes	p_Endoderm	0.04407072352781515	0.2255381139373848
+single cells	758	n_genes	p_Mesoderm	0.11574744721769102	0.001411878907478843
+single cells	758	n_genes	p_Ectoderm	0.05383211947202225	0.13868041221929295
+single cells	758	n_genes	p_Trophectoderm	0.036827556237362336	0.3112516890562159
+single cells	758	n_genes	S_R_z	0.23012945864726836	1.439331724359681e-10
+single cells	758	n_genes	DKL_from_0h	0.11641368828085981	0.0013240681539829517
+single cells	758	lib_size	S_R	0.028855313082568192	0.42760724753654156
+single cells	758	lib_size	I_lineage	0.0024608336799966228	0.9460726341195409
+single cells	758	lib_size	H_lineage	-0.0024608336799966228	0.9460726341195409
+single cells	758	lib_size	effective_K	-0.0024608336799966228	0.9460726341195409
+single cells	758	lib_size	score_Pluripotency	-0.07528521263173893	0.03824136696704289
+single cells	758	lib_size	score_Endoderm	-0.0634552000121969	0.08082616661090833
+single cells	758	lib_size	score_Mesoderm	-0.083246174398081	0.021899058247767396
+single cells	758	lib_size	score_Ectoderm	-0.1215056213392132	0.0008017923915697905
+single cells	758	lib_size	score_Trophectoderm	-0.07367748489804275	0.042572209601377566
+single cells	758	lib_size	p_Pluripotency	0.030935047432784447	0.39504965747337983
+single cells	758	lib_size	p_Endoderm	0.015005942609639751	0.6799861608630826
+single cells	758	lib_size	p_Mesoderm	-0.02222793143560544	0.5411727731964027
+single cells	758	lib_size	p_Ectoderm	-0.03533207088800826	0.3313225185285258
+single cells	758	lib_size	p_Trophectoderm	-0.0413427029244522	0.2556024075068398
+single cells	758	lib_size	S_R_z	0.051360640143638905	0.15775876406122744
+single cells	758	lib_size	DKL_from_0h	-0.06351760788063278	0.08052759421061775
+single-cell time medians	6	time_h	S_R	-0.3142857142857143	0.5440932944606414
+single-cell time medians	6	time_h	I_lineage	-1.0	0.0
+single-cell time medians	6	time_h	H_lineage	1.0	0.0
+single-cell time medians	6	time_h	effective_K	1.0	0.0
+single-cell time medians	6	time_h	score_Pluripotency	-1.0	0.0
+single-cell time medians	6	time_h	score_Endoderm	0.8285714285714287	0.04156268221574334
+single-cell time medians	6	time_h	score_Mesoderm	0.4285714285714286	0.3965014577259474
+single-cell time medians	6	time_h	score_Ectoderm	0.7714285714285715	0.07239650145772594
+single-cell time medians	6	time_h	score_Trophectoderm	-0.48571428571428577	0.3287230320699709
+single-cell time medians	6	time_h	p_Pluripotency	-0.7714285714285715	0.07239650145772594
+single-cell time medians	6	time_h	p_Endoderm	0.942857142857143	0.004804664723032055
+single-cell time medians	6	time_h	p_Mesoderm	0.48571428571428577	0.3287230320699709
+single-cell time medians	6	time_h	p_Ectoderm	1.0	0.0
+single-cell time medians	6	time_h	p_Trophectoderm	0.8285714285714287	0.04156268221574334
+single-cell time medians	6	time_h	S_R_z	-0.6	0.20799999999999982
+single-cell time medians	6	time_h	DKL_from_0h	0.7714285714285715	0.07239650145772594
+single-cell time medians	6	n_genes	S_R	0.6571428571428573	0.15617492711370237
+single-cell time medians	6	n_genes	I_lineage	0.08571428571428573	0.8717434402332361
+single-cell time medians	6	n_genes	H_lineage	-0.08571428571428573	0.8717434402332361
+single-cell time medians	6	n_genes	effective_K	-0.08571428571428573	0.8717434402332361
+single-cell time medians	6	n_genes	score_Pluripotency	0.08571428571428573	0.8717434402332361
+single-cell time medians	6	n_genes	score_Endoderm	0.2571428571428572	0.6227871720116618
+single-cell time medians	6	n_genes	score_Mesoderm	0.2	0.704
+single-cell time medians	6	n_genes	score_Ectoderm	0.48571428571428577	0.3287230320699709
+single-cell time medians	6	n_genes	score_Trophectoderm	0.2	0.704
+single-cell time medians	6	n_genes	p_Pluripotency	-0.3714285714285715	0.46847813411078715
+single-cell time medians	6	n_genes	p_Endoderm	-0.2	0.704
+single-cell time medians	6	n_genes	p_Mesoderm	0.3714285714285715	0.46847813411078715
+single-cell time medians	6	n_genes	p_Ectoderm	-0.08571428571428573	0.8717434402332361
+single-cell time medians	6	n_genes	p_Trophectoderm	0.2571428571428572	0.6227871720116618
+single-cell time medians	6	n_genes	S_R_z	0.48571428571428577	0.3287230320699709
+single-cell time medians	6	n_genes	DKL_from_0h	0.3714285714285715	0.46847813411078715
+single-cell time medians	6	lib_size	S_R	-0.028571428571428574	0.9571545189504373
+single-cell time medians	6	lib_size	I_lineage	0.4285714285714286	0.3965014577259474
+single-cell time medians	6	lib_size	H_lineage	-0.4285714285714286	0.3965014577259474
+single-cell time medians	6	lib_size	effective_K	-0.4285714285714286	0.3965014577259474
+single-cell time medians	6	lib_size	score_Pluripotency	0.4285714285714286	0.3965014577259474
+single-cell time medians	6	lib_size	score_Endoderm	-0.6	0.20799999999999982
+single-cell time medians	6	lib_size	score_Mesoderm	-0.8857142857142858	0.01884548104956266
+single-cell time medians	6	lib_size	score_Ectoderm	-0.48571428571428577	0.3287230320699709
+single-cell time medians	6	lib_size	score_Trophectoderm	-0.3142857142857143	0.5440932944606414
+single-cell time medians	6	lib_size	p_Pluripotency	0.5428571428571429	0.26570262390670557
+single-cell time medians	6	lib_size	p_Endoderm	-0.14285714285714288	0.7871720116618075
+single-cell time medians	6	lib_size	p_Mesoderm	-0.7714285714285715	0.07239650145772594
+single-cell time medians	6	lib_size	p_Ectoderm	-0.4285714285714286	0.3965014577259474
+single-cell time medians	6	lib_size	p_Trophectoderm	-0.4285714285714286	0.3965014577259474
+single-cell time medians	6	lib_size	S_R_z	0.3714285714285715	0.46847813411078715
+single-cell time medians	6	lib_size	DKL_from_0h	-0.5428571428571429	0.26570262390670557
+bulk profiles	15	time_h	S_R	-0.3055050463303894	0.2681609597162533
+bulk profiles	15	time_h	I_lineage	0.5891883036371794	0.02082068930547127
+bulk profiles	15	time_h	H_lineage	-0.5891883036371794	0.02082068930547127
+bulk profiles	15	time_h	effective_K	-0.5891883036371794	0.02082068930547127
+bulk profiles	15	time_h	score_Pluripotency	-0.949247822526567	6.694317497518162e-08
+bulk profiles	15	time_h	score_Endoderm	0.9819805060619657	8.648244862274882e-11
+bulk profiles	15	time_h	score_Mesoderm	-0.07637626158259735	0.7867476945561469
+bulk profiles	15	time_h	score_Ectoderm	-0.7528517213141738	0.0011978412625517812
+bulk profiles	15	time_h	score_Trophectoderm	-0.8946933499675688	6.7288686840436726e-06
+bulk profiles	15	time_h	p_Pluripotency	-0.687386354243376	0.0046305847112969685
+bulk profiles	15	time_h	p_Endoderm	0.687386354243376	0.0046305847112969685
+bulk profiles	15	time_h	p_Mesoderm	-0.3273268353539886	0.23368817160502264
+bulk profiles	15	time_h	p_Ectoderm	-0.6982972487551756	0.0037860002719018893
+bulk profiles	15	time_h	p_Trophectoderm	-0.5891883036371794	0.02082068930547127
+bulk profiles	15	time_h	DKL_from_mean	0.687386354243376	0.0046305847112969685
+bulk time medians	5	time_h	S_R	-0.09999999999999999	0.8728885715695383
+bulk time medians	5	time_h	I_lineage	0.6	0.28475697986529375
+bulk time medians	5	time_h	H_lineage	-0.6	0.28475697986529375
+bulk time medians	5	time_h	effective_K	-0.6	0.28475697986529375
+bulk time medians	5	time_h	score_Pluripotency	-0.9999999999999999	1.4042654220543672e-24
+bulk time medians	5	time_h	score_Endoderm	0.9999999999999999	1.4042654220543672e-24
+bulk time medians	5	time_h	score_Mesoderm	0.09999999999999999	0.8728885715695383
+bulk time medians	5	time_h	score_Ectoderm	-0.8999999999999998	0.03738607346849874
+bulk time medians	5	time_h	score_Trophectoderm	-0.8999999999999998	0.03738607346849874
+bulk time medians	5	time_h	p_Pluripotency	-0.7	0.1881204043741873
+bulk time medians	5	time_h	p_Endoderm	0.7	0.1881204043741873
+bulk time medians	5	time_h	p_Mesoderm	-0.3	0.6238376647810728
+bulk time medians	5	time_h	p_Ectoderm	-0.7	0.1881204043741873
+bulk time medians	5	time_h	p_Trophectoderm	-0.6	0.28475697986529375
+bulk time medians	5	time_h	DKL_from_mean	0.7	0.1881204043741873

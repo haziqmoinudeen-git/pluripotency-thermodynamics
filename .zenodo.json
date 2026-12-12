@@ -1,0 +1,15 @@
+{
+  "title": "The thermodynamic cost of maintaining pluripotency",
+  "description": "Computational materials for the study of developmental information, molecular persistence and energy demand in pluripotency. The deposit contains Python analysis and plotting code, derived data, analytical model grids, source mappings, validation tests and instructions for acquiring upstream resources. Original study files remain with their providers. Original code is under MIT. Author-owned derived data, figures and documentation are under CC BY 4.0. Third-party rights remain separate. Correspondence — haziq.moinudeen.25@ucl.ac.uk",
+  "upload_type": "software",
+  "version": "v1.0.0",
+  "creators": [
+    {
+      "name": "Moinudeen, Haziq",
+      "affiliation": "UCL Elizabeth Garrett Anderson Institute for Women’s Health, 84–86 Chenies Mews, London WC1E 6HU, United Kingdom."
+    }
+  ],
+  "keywords": [],
+  "license": "MIT",
+  "related_identifiers": []
+}

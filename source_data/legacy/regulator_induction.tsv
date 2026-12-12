@@ -1,0 +1,6 @@
+set	n	median_induction_slope	matched_null_median	p
+fast regulators (top quartile)	388	-0.00032947390323872903		
+slow regulators (other quartiles)	722	-0.00030650457673251204		
+all Pol II regulators	1110	-0.0003245068870424725		
+fast regulators vs matched controls	388	-0.00032947390323872903	-0.00022888655564389255	0.8962075848303394
+fast regulators vs matched controls (|slope|)	388	0.0010633009090379266	0.0011660580194711593	0.8323353293413174

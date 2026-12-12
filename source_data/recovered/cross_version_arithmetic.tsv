@@ -1,0 +1,22 @@
+quantity	value	unit	interpretation
+Historical maintenance index ratio	2.269717032880892	ratio	hPSC/endoderm different selected TPM denominators
+Historical parameterised total ratio	2.3620302865153064	ratio	hPSC/endoderm assuming equal selected molecule pools
+hPSC selected baseline TPM	339907.99999999994	TPM	Rate-filtered and length-mapped pool denominator
+mesoderm selected baseline TPM	269255.045	TPM	Rate-filtered and length-mapped pool denominator
+endoderm selected baseline TPM	326623.66000000003	TPM	Rate-filtered and length-mapped pool denominator
+ectoderm selected baseline TPM	319410.385	TPM	Rate-filtered and length-mapped pool denominator
+Ratio at both minimum offsets	1.313756098763643	ratio	Demonstration on shared genes
+Required hPSC extra offset at endoderm minimum for ratio 1	-0.11083690705460893	h^-1	Negative solution outside admissible range
+Required endoderm extra offset at hPSC minimum for ratio 1	0.10288666514218824	h^-1	Negative solution outside admissible range
+Required hPSC extra offset at endoderm minimum for ratio 2.27	0.3378009760464048	h^-1	Negative solution outside admissible range
+Required endoderm extra offset at hPSC minimum for ratio 2.27	-0.138136909513192	h^-1	Negative solution outside admissible range
+Optimum resetting for eligible event flux at 4h	0.13266559657295185	h^-1	Alpha=0.15/h and tc=4h; differentiating log(flux)
+OmniPath cached interaction rows	86188.0	rows	Raw table rows; graph has 83951 unordered edges
+Historical Landauer estimate in exploratory registry	1e-12	J/cell/h	Conflicts with formula and retained one-bit scenario
+Historical floor/biochemical ratio in exploratory log	3.7e-07	ratio	Conflicts with exact conversion; correct illustrative ratio about 2.72e-6
+hPSC earlier reported effective lifetime in analysis registry	6.7	h	Historical proxy; contrasted with later length-mapped fits
+endoderm earlier reported effective lifetime in analysis registry	12.3	h	Historical proxy; contrasted with later length-mapped fits
+Direct whole cell, t0_tpm: mouse/historical human scenario ratio	1.0187279915896947	ratio	Descriptive cross-system comparison
+Compartment-derived, t0_tpm: mouse/historical human scenario ratio	1.488307156462156	ratio	Descriptive cross-system comparison
+Direct whole cell, whole_tpm: mouse/historical human scenario ratio	1.3911013424345997	ratio	Descriptive cross-system comparison
+Compartment-derived, whole_tpm: mouse/historical human scenario ratio	2.053658764343272	ratio	Descriptive cross-system comparison

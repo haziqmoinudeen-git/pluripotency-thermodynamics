@@ -1,0 +1,4 @@
+condition	n_genes	median_rate	paired_delta
+LIF+	15367	0.0983	0
+LIF withdrawal	15367	0.1348	0.0411
+Retinoic acid	15367	0.0781	-0.0153

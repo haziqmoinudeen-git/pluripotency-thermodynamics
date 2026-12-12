@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: Cite this computational release alongside the manuscript.
+type: software
+title: The thermodynamic cost of maintaining pluripotency
+authors:
+- family-names: Moinudeen
+  given-names: Haziq
+  affiliation: UCL Elizabeth Garrett Anderson Institute for Women’s Health, 84–86
+    Chenies Mews, London WC1E 6HU, United Kingdom.
+  email: haziq.moinudeen.25@ucl.ac.uk
+version: v1.0.0
+license: MIT

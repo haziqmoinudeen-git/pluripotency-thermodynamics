@@ -1,0 +1,21 @@
+source	result	value	unit	interpretation
+Huth et al. 2022	2i WT mean half-life	141	min	SLAM-seq, Fig. 3E
+Huth et al. 2022	2i Smg5 KO mean half-life	167	min	SLAM-seq, Fig. 3E
+Huth et al. 2022	2i Smg6 KO mean half-life	188	min	SLAM-seq, Fig. 3E
+Huth et al. 2022	N0–N6 WT mean half-life	149	min	SLAM-seq, Fig. 3E
+Huth et al. 2022	N0–N6 Smg5 KO mean half-life	160	min	SLAM-seq, Fig. 3E
+Huth et al. 2022	N0–N6 Smg6 KO mean half-life	182	min	SLAM-seq, Fig. 3E
+Birket et al. 2011	H9 hESC generation time	20.3	h	Fig. 6
+Birket et al. 2011	H9 NSC generation time	14.2	h	Fig. 6
+Birket et al. 2011	I6 hESC generation time	24.2	h	Fig. 6
+Birket et al. 2011	I6 NSC generation time	14.1	h	Fig. 6
+Birket et al. 2011	hESC macromolecule-synthesis-sensitive respiration	41	percent	Translation and DNA/RNA synthesis inhibition, Discussion
+Birket et al. 2011	NSC macromolecule-synthesis-sensitive respiration	52	percent	Translation and DNA/RNA synthesis inhibition, Discussion
+Protein D2O study 2025	hiPSC protein apparent rate 10th percentile	0.033	h^-1	Isotope incorporation includes growth dilution, Fig. 4B
+Protein D2O study 2025	early mesendoderm proteins fitted	1892	proteins	Nonstationary D2O incorporation, Table S6 and Fig. 6
+Birket et al. 2011	hESC translation-sensitive oxygen flux	32.7	pmol O2/min/10 ug protein	Table 1, SEM 5.3
+Birket et al. 2011	NSC translation-sensitive oxygen flux	19.2	pmol O2/min/10 ug protein	Table 1, SEM 1.5
+Birket et al. 2011	hESC DNA/RNA synthesis-sensitive oxygen flux	18.8	pmol O2/min/10 ug protein	Table 1, SEM 0.7
+Birket et al. 2011	NSC DNA/RNA synthesis-sensitive oxygen flux	13.5	pmol O2/min/10 ug protein	Table 1, SEM 1.4
+Birket et al. 2011	hESC proteasome-sensitive oxygen flux	9.9	pmol O2/min/10 ug protein	Table 1, SEM 2.7
+Birket et al. 2011	NSC proteasome-sensitive oxygen flux	8.3	pmol O2/min/10 ug protein	Table 1, SEM 1.4

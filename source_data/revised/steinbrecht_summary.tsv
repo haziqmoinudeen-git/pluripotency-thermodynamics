@@ -1,0 +1,5 @@
+weight	fit	n	fraction_supplied_weight	weighted_rate	median_half_life_h	stock_to_flux_h	scenario_atp_per_cell_h
+t0_tpm	Direct whole cell	9709	0.796728782	0.1432919147	2.712802937	6.978760819	376227251.2
+t0_tpm	Compartment-derived	9783	0.79710939	0.20934183	1.88014959	4.776876173	549647909
+whole_tpm	Direct whole cell	9713	0.6730488863	0.1956690859	2.712029663	5.11066935	513748751.9
+whole_tpm	Compartment-derived	9787	0.6816521512	0.288862875	1.877868285	3.461850195	758438364.5

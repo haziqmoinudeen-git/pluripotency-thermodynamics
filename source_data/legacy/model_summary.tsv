@@ -1,0 +1,14 @@
+quantity	value	unit	note
+median_observed_k_per_h	0.1352919291627183	h^-1	actinomycin-D fits, GSE269272
+median_observed_half_life_h	5.123344643317809	h	
+kB_T_ln2	2.9681136706905537e-21	J/bit	310.15 K
+ATP_free_energy	8.302695335869234e-20	J/ATP	50 kJ/mol physiological estimate
+bits_per_ATP_at_floor	27.972969559274155	bits/ATP	maximum at the Landauer floor
+median_transcript_length	3282.0	nt	UCSC refGene hg38 median exon length
+atp_per_median_transcript	13128.0	ATP	4 ATP-equivalents per nt
+transcript_energy	1.089977843692913e-15	J	biochemical estimate
+biochemical_over_floor_per_transcript	367229.1443741511	dimensionless	one bit per erased transcript
+p1_at_balanced	0.5		alpha=beta
+R_per_h_N1000_balanced	67.64596458135914	h^-1	
+landauer_W_N1000_balanced	5.577247562249473e-23	W	1 bit per reset, per cell
+atp_W_N1000_balanced	1.5601217628334052e-21	W	1 ATP per reset

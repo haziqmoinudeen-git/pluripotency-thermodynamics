@@ -1,0 +1,61 @@
+genotype	chase	version	stage	n
+WT	3h	legacy	input collapsed genes	22281
+WT	3h	legacy	chase depth	3028
+WT	3h	legacy	pulse conversion fraction	3028
+WT	3h	legacy	chase fraction positive	3028
+WT	3h	legacy	chase fraction decreases	2676
+WT	3h	revised	input collapsed genes	22281
+WT	3h	revised	chase depth	3028
+WT	3h	revised	pulse depth	2253
+WT	3h	revised	background depth	2246
+WT	3h	revised	corrected pulse at least .02	2242
+WT	6h	legacy	input collapsed genes	22281
+WT	6h	legacy	chase depth	3187
+WT	6h	legacy	pulse conversion fraction	3186
+WT	6h	legacy	chase fraction positive	3181
+WT	6h	legacy	chase fraction decreases	3175
+WT	6h	revised	input collapsed genes	22281
+WT	6h	revised	chase depth	3187
+WT	6h	revised	pulse depth	2114
+WT	6h	revised	background depth	2114
+WT	6h	revised	corrected pulse at least .02	2110
+Smg5	3h	legacy	input collapsed genes	22281
+Smg5	3h	legacy	chase depth	2092
+Smg5	3h	legacy	pulse conversion fraction	2092
+Smg5	3h	legacy	chase fraction positive	2092
+Smg5	3h	legacy	chase fraction decreases	2030
+Smg5	3h	revised	input collapsed genes	22281
+Smg5	3h	revised	chase depth	2092
+Smg5	3h	revised	pulse depth	2066
+Smg5	3h	revised	background depth	2049
+Smg5	3h	revised	corrected pulse at least .02	2049
+Smg5	6h	legacy	input collapsed genes	22281
+Smg5	6h	legacy	chase depth	4356
+Smg5	6h	legacy	pulse conversion fraction	4356
+Smg5	6h	legacy	chase fraction positive	4356
+Smg5	6h	legacy	chase fraction decreases	4354
+Smg5	6h	revised	input collapsed genes	22281
+Smg5	6h	revised	chase depth	4356
+Smg5	6h	revised	pulse depth	2530
+Smg5	6h	revised	background depth	2484
+Smg5	6h	revised	corrected pulse at least .02	2484
+Smg6	3h	legacy	input collapsed genes	22281
+Smg6	3h	legacy	chase depth	4692
+Smg6	3h	legacy	pulse conversion fraction	4692
+Smg6	3h	legacy	chase fraction positive	4692
+Smg6	3h	legacy	chase fraction decreases	3141
+Smg6	3h	revised	input collapsed genes	22281
+Smg6	3h	revised	chase depth	4692
+Smg6	3h	revised	pulse depth	1986
+Smg6	3h	revised	background depth	1970
+Smg6	3h	revised	corrected pulse at least .02	1967
+Smg6	6h	legacy	input collapsed genes	22281
+Smg6	6h	legacy	chase depth	2263
+Smg6	6h	legacy	pulse conversion fraction	2263
+Smg6	6h	legacy	chase fraction positive	2263
+Smg6	6h	legacy	chase fraction decreases	2240
+Smg6	6h	revised	input collapsed genes	22281
+Smg6	6h	revised	chase depth	2263
+Smg6	6h	revised	pulse depth	1825
+Smg6	6h	revised	background depth	1825
+Smg6	6h	revised	corrected pulse at least .02	1822

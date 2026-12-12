@@ -1,0 +1,4 @@
+programme	matched_state	mismatched_states	mismatched_minus_matched_relative_rate
+Endoderm	endoderm	3	-0.035306982816297294
+Ectoderm	ectoderm	1	0.0145550364281289
+Pluripotency	hPSC	1	0.0235841872860846

@@ -1,0 +1,9 @@
+quantity	value	unit	formula
+Landauer floor	2.9681136706905537e-21	J per bit	k_B T ln2, T=310.15 K
+ATP free energy	8.302695335869234e-20	J per ATP	50 kJ/mol / N_A
+bits per ATP at floor	27.972969559274155	bits	dG_ATP / (k_B T ln2)
+median transcript length	3282.0	nt	UCSC refGene hg38 exon length
+ATP per transcript	13128.0	ATP	4 x L
+transcript energy	1.089977843692913e-15	J	4 L dG_ATP
+biochemical/floor (1 bit)	367229.1443741511	dimensionless	4 L dG_ATP / (k_B T ln2)
+biochemical/floor (log2 14721 bits)	26523.18867699339	dimensionless	identity information
