@@ -35,7 +35,7 @@ The verification step checks 95 source files and writes the principal ratios to 
 
 - [Source data](source_data/) · [Study accessions](data/dataset_manifest.tsv) · [Data dictionary](data/columns.tsv)
 - [Analysis scripts](scripts/) · [Publication code](production/) · [Methods](documentation/METHODS.md)
-- [Research website source](docs/index.html) · [AI-assisted research](documentation/AI_ASSISTANCE.md)
+- [Research website](https://haziqmoinudeen-git.github.io/pluripotency-thermodynamics/) · [AI-assisted research](documentation/AI_ASSISTANCE.md) · [Zenodo DOI 10.5281/zenodo.25148310 (reserved, unpublished)](https://doi.org/10.5281/zenodo.25148310)
 
 ## Citation and licensing
 
@@ -47,6 +47,7 @@ Haziq Moinudeen. *The thermodynamic cost of maintaining pluripotency*. [Computat
   title = {The thermodynamic cost of maintaining pluripotency},
   howpublished = {Computational companion},
   version = {v1.0.0},
+  doi = {10.5281/zenodo.25148310},
   url = {https://github.com/haziqmoinudeen-git/pluripotency-thermodynamics}
 }
 ```

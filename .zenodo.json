@@ -1,6 +1,6 @@
 {
   "title": "The thermodynamic cost of maintaining pluripotency",
-  "description": "Stochastic models relate developmental specificity and molecular persistence to the energy required for molecular renewal. The accompanying code analyses single-cell transcriptomes, RNA kinetics, protein labelling and cellular respiration. This distribution includes derived data, figure scripts and numerical tests. Original software is licensed under MIT. Original derived data, figures and documentation are licensed under CC BY 4.0. External data retain their source terms.",
+  "description": "Stochastic models relate developmental specificity and molecular persistence to the energy required for molecular renewal. The accompanying code analyses single-cell transcriptomes, RNA kinetics, protein labelling and cellular respiration. This distribution includes derived data, figure scripts and numerical tests. Original software is licensed under MIT. Original derived data, figures and documentation are licensed under CC BY 4.0. External data retain their source terms. Combined archive DOI 10.5281/zenodo.25148310 (reserved, unpublished).",
   "upload_type": "software",
   "version": "v1.0.0",
   "creators": [
@@ -17,5 +17,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "doi": "10.5281/zenodo.25148310"
 }
