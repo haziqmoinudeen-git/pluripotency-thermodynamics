@@ -13,7 +13,7 @@ $$
 \frac{P_{\min}}{M}=\frac{k_{\mathrm B}T\ln 2}{t_c}\left[\log_2 K-I_{\mathrm{spec}}\right]\ln\left(\frac{1}{s}\right)
 $$
 
-Here *s* is the probability that a record persists throughout the commitment interval *t*<sub>c</sub>. The uncertainty discarded on resetting a common register is log₂ *K* − *I*<sub>spec</sub> bits.
+Here *s* is the probability that a record persists throughout the commitment interval *t*<sub>c</sub>. For *K* possible labels and developmental specificity *I*<sub>spec</sub>, resetting a common register discards log₂ *K* − *I*<sub>spec</sub> bits.
 
 <p align="center"><a href="source_data/recovered/legacy_umap.tsv"><img align="middle" width="54%" src="docs/media/2A.png" alt="UMAP of 758 human cells sampled over 96 hours of endoderm induction"></a> <a href="source_data/legacy/turnover_rates.csv.gz"><img align="middle" width="43%" src="docs/media/2D.png" alt="Apparent RNA half-life distributions in human pluripotent cells and three germ-layer derivatives"></a></p>
 
@@ -21,7 +21,7 @@ Here *s* is the probability that a record persists throughout the commitment int
 
 ## Computational reproducibility
 
-From the repository root on Linux with Python 3.12 and GNU Make, verify the distributed numerical results.
+Run these commands from the repository root on Linux with Python 3.12 and GNU Make.
 
 ```bash
 make environment
@@ -29,13 +29,13 @@ source .venv/bin/activate
 make verify
 ```
 
-This validates 95 source files and writes the principal ratios to `results/principal.tsv`. Follow the [input instructions](data/README.md) to restore three local tables, then run `make reproduce-publication` for the figures and tables. See the [analysis workflow](documentation/WORKFLOW.md) and [reproduction notes](documentation/REPRODUCIBILITY.md) for upstream inputs.
+The verification step checks 95 source files and writes the principal ratios to `results/principal.tsv`. Follow the [input instructions](data/README.md) to restore three local tables, then run `make reproduce-publication` for the figures and tables. See the [analysis workflow](documentation/WORKFLOW.md) and [reproduction notes](documentation/REPRODUCIBILITY.md) for upstream inputs.
 
 ## Data and code availability
 
 - [Source data](source_data/) · [Study accessions](data/dataset_manifest.tsv) · [Data dictionary](data/columns.tsv)
 - [Analysis scripts](scripts/) · [Publication code](production/) · [Methods](documentation/METHODS.md)
-- [Website source](docs/index.html) · Preprint, supplement and archive identifiers pending
+- [Research website source](docs/index.html) · [AI-assisted research](documentation/AI_ASSISTANCE.md)
 
 ## Citation and licensing
 
@@ -46,7 +46,8 @@ Haziq Moinudeen. *The thermodynamic cost of maintaining pluripotency*. [Computat
   author = {Moinudeen, Haziq},
   title = {The thermodynamic cost of maintaining pluripotency},
   howpublished = {Computational companion},
-  version = {v1.0.0}
+  version = {v1.0.0},
+  url = {https://github.com/haziqmoinudeen-git/pluripotency-thermodynamics}
 }
 ```
 

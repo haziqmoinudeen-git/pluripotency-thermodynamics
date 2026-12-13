@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
-"""Quantitative biochemical energetic model of transcript turnover.
+"""Energetic scales of transcript turnover.
 
-Three scales are kept strictly separate:
-
-1. FUNDAMENTAL FLOOR. Landauer: k_B T ln2 = 2.968e-21 J per bit at 310.15 K.
+1. Landauer bound. k_B T ln2 = 2.968e-21 J per bit at 310.15 K.
    For an erasure flux J bits/s the dissipative floor is P = k_B T ln2 J.
 
-2. BIOCHEMICAL COST (parameterised estimate, not a measurement).
+2. Modelled biochemical expenditure.
    Per nucleotide of mRNA synthesised:
        NTP incorporation (NTP -> NMP + PPi)        2 ATP-equivalents
        NTP production (de novo/salvage)            1-2 ATP-equivalents
@@ -16,16 +14,15 @@ Three scales are kept strictly separate:
    M_total (baseline 2e5; sensitivity 1e5-4e5).
    With those, synthesis flux = k_g M_g and ATP demand = sum k_g M_g L_g c_nt.
 
-3. RELATIVE-ABUNDANCE PROXY (no M_total, no length).
+3. Relative abundance and turnover.
    Fraction of total synthesis flux carried by a gene set:
        phi(S) = sum_{g in S} k_g E_g / sum_g k_g E_g
    and turnover per stored expression k_eff = sum k E / sum E.
-   These are the assumptions-free quantities and the ones used for
-   cross-state effect sizes.
+   Cross-state comparisons use these ratios, which are independent
+   of total mRNA pool size and transcript length.
 
-Measured ATP production is NOT available in the selected datasets; no
-denominator of measured cellular expenditure is claimed. The O2/glucose
-equivalents are stoichiometric conversions of the computed ATP demand.
+The RNA datasets lack matched ATP production measurements. Oxygen and
+glucose equivalents follow from stoichiometric conversion of modelled ATP demand.
 
 Outputs
 -------
@@ -174,10 +171,10 @@ def main():
          "unit": "dimensionless", "formula": "identity information"},
     ])
     units.to_csv(os.path.join(L.RESULTS, "energetics_units.tsv"), sep="\t", index=False)
-    print("\nunit audit:")
+    print("\nEnergy units")
     print(units.to_string(index=False))
 
-    # ---------- metabolic expression proxies (NOT measured expenditure) ----------
+    # Expression-based metabolic proxies
     terms = {"Glycolysis": "Glycolytic Process (GO:0006096)",
              "OxPhos": "Oxidative Phosphorylation (GO:0006119)",
              "Proteasome": "Ubiquitin-dependent Protein Catabolic Process (GO:0043161)",
@@ -195,7 +192,7 @@ def main():
                         "median_half_life_h": sub.half_life.median()})
     met = pd.DataFrame(out)
     met.to_csv(os.path.join(L.RESULTS, "metabolic_proxies.tsv"), sep="\t", index=False)
-    print("\nmetabolic expression proxies (NOT measured expenditure):")
+    print("\nMetabolic gene expression proxies")
     print(met.pivot(index="programme", columns="state", values="expression_tpm").round(1).to_string())
 
 

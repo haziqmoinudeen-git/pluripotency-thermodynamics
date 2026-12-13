@@ -1,13 +1,8 @@
 #!/usr/bin/env python3
-"""Publication figures (Journal of Theoretical Biology format).
+"""Exploratory plots and the single-cell UMAP embedding.
 
-Figure 1  differentiation as information acquisition (GSE75748)
-Figure 2  pluripotency as high transcript turnover (GSE269272)
-Figure 3  RNA-surveillance perturbation (GSE153455)
-Figure 4  record model, Landauer floor and biochemical cost (theory)
-Figure S1 negative controls: network entropy and programme-pool turnover
-
-All panels read results/ tables. Model panels are labelled as models.
+The analysis uses umap_timecourse() for GSE75748. The scripts under
+production/ render the numbered figures from the source tables.
 """
 import json
 import os

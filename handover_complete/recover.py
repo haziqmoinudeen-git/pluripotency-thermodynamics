@@ -1,4 +1,4 @@
-"""Recover missing numerical views, output only under handover_complete."""
+"""Compute matched cohorts, null distributions and sensitivity summaries."""
 from pathlib import Path
 import sys
 import importlib
@@ -75,7 +75,7 @@ def expression():
     emb, times = figure.umap_timecourse()
     save(pd.DataFrame({"cell":sc.iloc[:,0],"time_h":times,"UMAP1":emb[:,0],"UMAP2":emb[:,1]}),"legacy_umap")
     metrics=["S_R","S_R_z","I_lineage","DKL_from_0h"]
-    # Export exact inputs for the legacy panel from archived per-cell observations.
+    # Extract the panel data from individual cell profiles.
     save(sc[["time_h",*metrics]],"legacy_entropy_panel")
 
 

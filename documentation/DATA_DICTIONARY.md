@@ -1,5 +1,22 @@
 # Data dictionary
 
-See data/columns.tsv in the repository or metadata/columns.tsv in the archive for file, field, type, study, method, unit family and missing-value convention. The header or row unit overrides generic families. For summary records mean, median, q25, q75 and sd inherit the named outcome. Half-lives and time windows are in hours except published Huth means in minutes. Ratios, z scores, proportions, R squared and probabilities are dimensionless. KL and label entropy use bits. Relative decline and class excess are per hour. Rates in original kinetic workbooks can be per minute and are converted by the analysis. TPM is transcripts per million. Raw OCR and reconstructed ATP supply for Birket are distinct pmol per minute per 10 micrograms of protein. Varum axis numbers have ambiguous normalisation. Scenario totals are ATP equivalents per cell per hour, while the maintenance index divides again by represented TPM.
+The [column definitions](../data/columns.tsv) give each field’s type, units, source study and method. Paths beginning with `processed/` correspond to `source_data/` in this repository. The [file inventory](../data/source_views.tsv) lists distributed tables. Three [local inputs](../data/local_inputs.tsv) are generated separately.
 
-Derived log_self and log_exit are natural logs of hourly apparent incorporation. Selected means both R squared values are at least 0.7. Delta is exit minus baseline per hour. In anchored_ecdf, paired 1 denotes within-entry change. Frequency is multiplicity. Numeric grid values for specificity are bits, suppression is one minus survival, cost is dimensionless, all fluxes are per hour and label memory is measured in bits. Suffixes indicate window hours. Blank and NA indicate missing observations.
+## Units and conventions
+
+| Quantity | Interpretation |
+|---|---|
+| Time | Hours, except for published Huth half-lives in minutes. The analysis converts kinetic rates reported per minute to hourly rates. |
+| RNA abundance | TPM denotes transcripts per million. The maintenance-cost index divides modelled replacement expenditure by the baseline TPM represented in the fitted pool. |
+| Information | Label entropy, specificity, memory and Kullback–Leibler divergence are in bits. |
+| Model grids | Suppression is one minus survival probability. Normalised cost is dimensionless. Fluxes are hourly. Numeric suffixes identify commitment windows in hours. |
+| Relative decline | Rates and differences between gene classes are per hour. |
+| Respiration and ATP | Birket oxygen consumption and reconstructed ATP supply are in pmol O₂ and pmol ATP, respectively, per minute per 10 µg protein. Varum estimates retain separate cell- and protein-based scenarios because the source panel omits the denominator. |
+| Replacement scenarios | ATP equivalents per cell per hour. |
+
+## Statistical fields
+
+- `mean`, `median`, `q25`, `q75` and `sd` use the units of the measured quantity. Field and row labels take precedence over general units.
+- Ratios, z scores, R² and probabilities are dimensionless. Blank fields and `NA` indicate missing values.
+- `log_self` and `log_exit` are natural logarithms of hourly apparent protein incorporation rates. `selected` requires R² ≥ 0.7 for both fits. `delta` is the exit rate minus the self-renewal rate.
+- In `anchored_ecdf`, `paired = 1` identifies within-entry differences. `frequency` gives the number of observations at each value.

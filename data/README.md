@@ -1,31 +1,52 @@
-# Local inputs
+# Study inputs
 
-Run commands from the repository root with the environment active. The offline route is `make verify`. See [rights](../THIRD_PARTY_NOTICES.md), [file manifest](dataset_manifest.tsv) and [distributed views](source_views.tsv).
+The [file inventory](source_views.tsv) lists the derived data used by `make verify`. Figure and table reproduction requires three additional tables. Obtain the source material under the [applicable terms](../THIRD_PARTY_NOTICES.md). Run the commands from the repository root with the Python environment active.
 
-## Restore only the omitted plotting tables
+## Protein incorporation
 
-1. Review [Alamillo et al.](https://doi.org/10.1016/j.crmeth.2025.101104), PMC12296481, and obtain the two supplementary workbooks for permitted use. Run the commands below or save [mmc5.xlsx](https://pmc-oa-opendata.s3.amazonaws.com/PMC12296481.1/mmc5.xlsx) and [mmc7.xlsx](https://pmc-oa-opendata.s3.amazonaws.com/PMC12296481.1/mmc7.xlsx) under workbooks/ and skip the first command.
+Figures 3F and S4B–D and Table S9 use two workbooks from [Alamillo et al.](https://doi.org/10.1016/j.crmeth.2025.101104) (PMC12296481).
 
-       python3 production/fetch_protein.py
-       python3 production/restore.py --protein workbooks
+```bash
+python3 production/fetch_protein.py
+python3 production/restore.py --protein workbooks
+```
 
-   These local views supply 3F, S4B–D and S9. Existing extracted data can instead be passed with `--extracted research/final_inputs/alamillo_proteins.tsv.gz`.
+For manual acquisition, save [mmc5.xlsx](https://pmc-oa-opendata.s3.amazonaws.com/PMC12296481.1/mmc5.xlsx) and [mmc7.xlsx](https://pmc-oa-opendata.s3.amazonaws.com/PMC12296481.1/mmc7.xlsx) in `workbooks/` and run the second command. For previously extracted measurements, use `python3 production/restore.py --extracted research/final_inputs/alamillo_proteins.tsv.gz`.
 
-2. For 4E, S4G and S11 obtain [Birket et al., Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC3021997/table/T1/) (DOI 10.1242/jcs.072272). For permitted local use copy [the blank template](birket_template.tsv) to workbooks/birket.tsv and enter the printed values. Keep the template row order and labels. Columns are hESC flux, SEM, sample count, corresponding NSC values, reported P and each percentage of total respiration. Use a decimal point and one decimal place for fluxes, SEM and percentages, except integer 8 in the unidentified NSC flux and integer 100 for totals. Use integer counts, P with three decimals, NS or <0.001 and empty fields for absent values. Save UTF-8 tab-separated text.
+## Inhibitor-sensitive respiration
 
-       python3 production/restore.py --respiration workbooks/birket.tsv --check
-       make reproduce-publication
+Figures 4E and S4G and Table S11 use [Birket et al., Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC3021997/table/T1/) (DOI 10.1242/jcs.072272). Copy the [template](birket_template.tsv) to `workbooks/birket.tsv` and transcribe the printed values. Preserve the row order, labels and UTF-8 tab-separated format.
 
-The validator compares the uncompressed bytes to [archived digests](local_inputs.tsv). No original table travels in this repository. Generated figures, tables and local inputs stay ignored. Use a clean checkout for a full run.
+| Fields | Format for matching the reference file |
+|---|---|
+| hESC and NSC flux, SEM and percentage of total respiration | One decimal place, except `8` for unidentified NSC flux and `100` for percentage totals |
+| Sample counts | Integers |
+| Reported P | Three decimal places, `NS` or `<0.001` |
+| Missing values | Empty fields |
 
-## Rebuild from processed upstream studies
+```bash
+python3 production/restore.py --respiration workbooks/birket.tsv --check
+make reproduce-publication
+```
 
-In addition to the above obtain [Sharova Table S2](https://pmc.ncbi.nlm.nih.gov/articles/PMC2644350/#supplementary-materials) as workbooks/dsn030_dsn030_Table2.xls and [Steinbrecht Dataset EV1 and Figure 1 source data](https://pmc.ncbi.nlm.nih.gov/articles/PMC11611909/#supplementary-materials) as workbooks/44320_2024_73_MOESM3_ESM.xlsx and workbooks/44320_2024_73_MOESM4_ESM.xlsx respectively. GSE13609 and GSE252199 document the experiments. The workbooks contain the processed measurements.
+The validator compares uncompressed table contents with [reference hashes](local_inputs.tsv). The local inputs and generated outputs are excluded from version control.
 
-The historical human OmniPath interactions snapshot must match the manifest digest at cache/omnipath_interactions.tsv. Consult [OmniPath](https://omnipathdb.org/) for the matching snapshot. The original request parameters are unknown. A current graph may differ. Without that snapshot use the supplied network results and stop before the full run.
+## Full analysis from processed measurements
 
-    python3 production/acquire.py --fetch
-    make data
-    make all
+In a separate checkout, prepare the inputs above and download the following workbooks to `workbooks/`.
 
-The opt-in downloader checks GSE75748, GSE269272, GSE153455, RefGene, GO Biological Process 2023 and the Varum Figure 3 JPEG against fixed digests. See the manifest for exact URLs and destinations. Do not bypass failures on changed source files.
+| Study | File |
+|---|---|
+| [Sharova, Table S2](https://pmc.ncbi.nlm.nih.gov/articles/PMC2644350/#supplementary-materials) · GSE13609 | `dsn030_dsn030_Table2.xls` |
+| [Steinbrecht, Dataset EV1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11611909/#supplementary-materials) · GSE252199 | `44320_2024_73_MOESM3_ESM.xlsx` |
+| [Steinbrecht, Figure 1 source data](https://pmc.ncbi.nlm.nih.gov/articles/PMC11611909/#supplementary-materials) · GSE252199 | `44320_2024_73_MOESM4_ESM.xlsx` |
+
+Place the matching human [OmniPath](https://omnipathdb.org/) interaction graph at `cache/omnipath_interactions.tsv`. The original query parameters are unavailable. The [manifest](dataset_manifest.tsv) identifies the required snapshot by checksum. If the snapshot is unavailable, use the distributed network results and the figure reproduction workflow above.
+
+```bash
+python3 production/acquire.py --fetch
+make data
+make all
+```
+
+The downloader retrieves GSE75748, GSE269272, GSE153455, RefGene, GO Biological Process 2023 and the Varum Figure 3 JPEG. It checks each file against the reference digest before installation. See [reproducibility](../documentation/REPRODUCIBILITY.md) for version dependencies.

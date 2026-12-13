@@ -2,11 +2,9 @@
 """Module B/E -- transcript half-lives and turnover fluxes across potency states
 (GSE269272: hPSC, mesoderm, endoderm, ectoderm; actinomycin-D 0/1/8 h).
 
-The fit is performed on log2(TPM + eps) with eps fixed at 0.05 TPM so that
-low-abundance, rapidly decaying transcripts are not silently discarded. An
-independent aggregate-pool fit (summing all markers of a programme at each
-time point) is used as a robustness check that does not depend on per-gene
-fits.
+The model fits log2(TPM + 0.05). The pseudocount accommodates low
+abundances. A separate fit uses the sum of marker abundances within each
+programme at each time point.
 
 Outputs
 -------

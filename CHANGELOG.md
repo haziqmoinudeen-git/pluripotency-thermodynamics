@@ -1,3 +1,8 @@
-# v1.0.0 · manuscript release candidate
+# Changelog
 
-Includes the apparent-rate and shared-reference analyses, theoretical curves, conditional energetics, independent RNA and incorporation benchmarks, final publication renderers and cross-study validation. The earlier discovery queue and superseded plots remain outside the release.
+## v1.0.0
+
+- Stochastic models of molecular persistence, resetting flux and energetic expenditure.
+- Single-cell and bulk analyses of developmental programme activity.
+- RNA decay, surveillance and protein incorporation analyses across complementary experimental systems.
+- Derived data, figure and table scripts, numerical tests and a locked Python environment.

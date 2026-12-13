@@ -1,6 +1,6 @@
 {
   "title": "The thermodynamic cost of maintaining pluripotency",
-  "description": "Computational materials for the study of developmental information, molecular persistence and energy demand in pluripotency. The deposit contains Python analysis and plotting code, derived data, analytical model grids, source mappings, validation tests and instructions for acquiring upstream resources. Original study files remain with their providers. Original code is under MIT. Author-owned derived data, figures and documentation are under CC BY 4.0. Third-party rights remain separate. Correspondence — haziq.moinudeen.25@ucl.ac.uk",
+  "description": "Stochastic models relate developmental specificity and molecular persistence to the energy required for molecular renewal. The accompanying code analyses single-cell transcriptomes, RNA kinetics, protein labelling and cellular respiration. This distribution includes derived data, figure scripts and numerical tests. Original software is licensed under MIT. Original derived data, figures and documentation are licensed under CC BY 4.0. External data retain their source terms.",
   "upload_type": "software",
   "version": "v1.0.0",
   "creators": [
@@ -11,5 +11,11 @@
   ],
   "keywords": [],
   "license": "MIT",
-  "related_identifiers": []
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/haziqmoinudeen-git/pluripotency-thermodynamics",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
 }

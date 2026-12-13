@@ -71,5 +71,5 @@ files[11]+=r'\par SEM denotes standard error of the mean. Dashes denote unavaila
 for j,prefix in enumerate(['S1_design','S3_Length','S5_Shared','S11_Oxygen'],1):shutil.copy(next(P('tables/machine_readable').glob(prefix+'*')),f'tables/main/M{j}.tsv')
 for n,t in files.items():P(f'tables/supplementary/S{n}.tex').write_text(t)
 m1=P('config/supplementary_tables.tex').read_text().split(r'\begin{longtable}',1)[1].split(r'\end{longtable}')[0]
-for j,t in enumerate([r'\begin{longtable}'+m1+r'\end{longtable}',m2,m3,m4],1):P(f'tables/main/M{j}.tex').write_text(r'\ReviewTitle{Candidate table '+str(j)+'}\n'+t)
+for j,t in enumerate([r'\begin{longtable}'+m1+r'\end{longtable}',m2,m3,m4],1):P(f'tables/main/M{j}.tex').write_text(r'\section*{Table M'+str(j)+'}\n'+t)
 P('main/main_tables.tex').write_text('\n\\clearpage\n'.join(r'\input{tables/main/M%d.tex}'%i for i in range(1,5)))

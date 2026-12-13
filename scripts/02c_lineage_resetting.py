@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Lineage-programme transcripts turn over faster in pluripotent cells.
+"""Paired decay-rate comparisons for lineage programmes.
 
 For every transcript measured in hPSC and in a differentiated state, the
 paired decay-rate difference dk = k_hPSC - k_state is computed. Programme
 genes (hand-curated markers and broad GO unions) are compared with
-expression-matched non-programme genes, so that the comparison is not driven
-by the strong abundance--stability relationship or by the global hPSC shift.
+expression-matched non-programme genes to account for the association
+between abundance and stability and the global shift in hPSCs.
 
 Outputs
 -------
