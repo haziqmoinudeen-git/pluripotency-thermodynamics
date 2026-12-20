@@ -1,7 +1,7 @@
 # The thermodynamic cost of maintaining pluripotency
 
 **Haziq Moinudeen** · [haziq.moinudeen.25@ucl.ac.uk](mailto:haziq.moinudeen.25@ucl.ac.uk)  
-UCL Elizabeth Garrett Anderson Institute for Women’s Health, 84–86 Chenies Mews, London WC1E 6HU, United Kingdom.
+Elizabeth Garrett Anderson Institute for Women’s Health, University College London, 84–86 Chenies Mews, London WC1E 6HU, United Kingdom.
 
 ![Molecular records across a commitment window. One label undergoes repeated writing and resetting while another persists.](docs/media/banner.svg)
 
@@ -35,7 +35,7 @@ The verification step checks 95 source files and writes the principal ratios to 
 
 - [Source data](source_data/) · [Study accessions](data/dataset_manifest.tsv) · [Data dictionary](data/columns.tsv)
 - [Analysis scripts](scripts/) · [Publication code](production/) · [Methods](documentation/METHODS.md)
-- [Research website](https://haziqmoinudeen-git.github.io/pluripotency-thermodynamics/) · [AI-assisted research](documentation/AI_ASSISTANCE.md) · [Zenodo DOI 10.5281/zenodo.25148310 (reserved, unpublished)](https://doi.org/10.5281/zenodo.25148310)
+- [Research website](https://haziqmoinudeen-git.github.io/pluripotency-thermodynamics/) · [AI-assisted research](documentation/AI_ASSISTANCE.md) · [Zenodo DOI 10.5281/zenodo.25148310 (published 13 December 2026)](https://doi.org/10.5281/zenodo.25148310)
 
 ## Citation and licensing
 

@@ -1,13 +1,12 @@
 cff-version: 1.2.0
-message: Cite the software alongside the manuscript. The Zenodo DOI is reserved and
-  the deposit is unpublished.
+message: Cite the software alongside the manuscript. The Zenodo archive was published on 13 December 2026.
 type: software
 title: The thermodynamic cost of maintaining pluripotency
 authors:
 - family-names: Moinudeen
   given-names: Haziq
-  affiliation: UCL Elizabeth Garrett Anderson Institute for Women’s Health, 84–86
-    Chenies Mews, London WC1E 6HU, United Kingdom.
+  affiliation: Elizabeth Garrett Anderson Institute for Women’s Health, University College London,
+    84–86 Chenies Mews, London WC1E 6HU, United Kingdom.
   email: haziq.moinudeen.25@ucl.ac.uk
 version: v1.0.0
 doi: 10.5281/zenodo.25148310
